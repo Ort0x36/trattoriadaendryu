@@ -672,7 +672,7 @@ var R = adessoRoma(), ORA = R.h*60 + R.mi;
   var cena = ORA >= min(ORARI.cena[0]) && ORA < min(ORARI.cena[1]);
   var pranzo = ORA >= min(ORARI.pranzo[0]) && ORA < min(ORARI.pranzo[1]);
   if (cena) { stato.textContent = "Aperto"; nota.textContent = "Cucina fino alle 22.30"; }
-  else if (pranzo) { c.classList.add("pranzo"); stato.textContent = "Ora di pranzo"; nota.textContent = "Per un tavolo adesso, chiamaci"; }
+  else if (pranzo) { c.classList.add("pranzo"); stato.textContent = "Pranzo"; nota.textContent = "Per sapere se c'è posto, chiamaci"; }
   else { c.classList.add("chiuso"); stato.textContent = "Chiuso ora"; nota.textContent = ORA >= min(ORARI.cena[1]) ? "Prenota per domani" : (ORA < min(ORARI.pranzo[0]) ? "Prenota per oggi" : "Ci vediamo a cena"); }
   // il cielo segue l'ora di Roma: giorno, tramonto, notte
   if (R.h >= 21 || R.h < 6) arco.classList.add("notte"); else if (R.h >= 8 && R.h < 16) arco.classList.add("giorno");
