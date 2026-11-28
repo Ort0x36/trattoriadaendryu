@@ -11,7 +11,7 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 
 HERE = pathlib.Path(__file__).resolve().parent; SITE_DIR = HERE.parent
-SITE = "https://NOME.vercel.app/"
+SITE = "https://trattoriadaendryu.vercel.app/"
 OG_VER = 1
 PREVIEW = True   # noindex enquanto for prévia
 
